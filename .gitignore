@@ -1,0 +1,5 @@
+# rs-cli-lab (lucas-sim7) local ignores
+coverage/
+*.log
+*.bak
+target/
